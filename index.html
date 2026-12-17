@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glafira Galuzina</title>
+<meta name="claude:search" content="Kunstnernettside for en billedkunstner som arbeider med tegning, pastell og videokunst. Viser verkserier med store bilder, videolenker, kommende utstillinger, CV og kontakt. Hvit side med koboltblå felt hentet fra kunstnerens egne himler, som en portefølje eller utstillingskatalog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;1,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm, humorous artist's portfolio, calm enough to let the works lead
+   IDEA an exhibition catalogue from a small Norwegian kunsthall: plates, captions, a cobalt cover
+   PICTURE her own pastel "Veien til Løten i feriesesongen", large, as the cover plate
+   COLOUR white paper, near-black ink, cobalt from her skies, moose-sign red as the one accent
+   TYPE Archivo 800 + Archivo, Caveat only for the artist's own short notes
+   LAYOUT laptop: name and intro across the top, cover plate full width beneath; phone: name, plate, intro */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101114);--ink:light-dark(#151515,#ecebe7);--soft:light-dark(#5a5a5a,#a7a6a2);--line:light-dark(#e0e0e0,#2b2c30);--blue:light-dark(#1f3fd1,#2238a8);--red:#e3312b;--paper:light-dark(#f3f3f1,#18191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:24px}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.soft{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:12px max(5vw,16px)}
+nav .me{font-weight:800;text-decoration:none;margin-right:auto}
+nav .links{display:flex;flex-wrap:wrap;gap:2px 18px}
+nav .links a{text-decoration:none;color:var(--soft);font-size:15px;padding:6px 0}
+nav .links a:hover{color:var(--ink);text-decoration:underline}
+</style>
+<nav aria-label="Hovedmeny"><div class="wrap">
+  <a class="me" href="#top">Glafira</a>
+  <div class="links"><a href="#arbeider">Arbeider</a><a href="#video">Video</a><a href="#kommende">Kommende</a><a href="#om">Om</a><a href="#cv">CV</a><a href="#kontakt">Kontakt</a></div>
+</div></nav>
+
+<style>
+.hero{padding-top:clamp(24px,4vw,52px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:28px}
+.hero h1{font-size:clamp(48px,8.5vw,112px)}
+.hero .intro{margin:0;font-size:19px;max-width:34em}
+.cover{margin:0;background:var(--blue);border-radius:4px;overflow:hidden;cursor:zoom-in}
+.cover img{width:100%;height:auto}
+.cap{font-size:14px;color:var(--soft);margin-top:10px}
+.cap i{color:var(--ink)}
+@media(max-width:760px){.hero .top{grid-template-columns:minmax(0,1fr)}.hero .intro{order:3}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <h1>Glafira Galuzina</h1>
+    <p class="intro">Billedkunstner i Løten. Jeg tegner og lager videokunst, konseptuelt, intuitivt og gjerne med humor, om hvordan mennesker og dyr lever side om side.</p>
+  </div>
+  <figure class="cover" data-zoom="img/sauer.jpg" data-cap="Veien til Løten i feriesesongen, 2024, pastell">
+    <img src="img/sauer.jpg" alt="Pastelltegning av en pyramide av sauer og en geit som står oppå hverandre på en asfaltvei under en dyp blå himmel" width="1600" height="1132">
+  </figure>
+  <p class="cap"><i>Veien til Løten i feriesesongen</i>, 2024, pastell</p>
+</div></header>
+
+<style>
+.series{border-top:2px solid var(--ink);padding-top:28px;margin-top:40px}
+.series:first-of-type{margin-top:0}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px 48px;margin-bottom:24px}
+.shead h3{font-size:clamp(26px,3vw,36px)}
+.shead p{margin:0 0 12px;max-width:66ch}
+.hand{font-family:Caveat,cursive;font-size:24px;line-height:1.2;color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid figure{margin:0}
+.grid .ph{background:var(--paper);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:zoom-in;border-radius:3px}
+.grid .ph img{width:100%;height:100%;object-fit:contain;transition:transform .4s}
+.grid figure:hover img{transform:scale(1.02)}
+.grid figcaption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.45}
+.grid figcaption i{color:var(--ink)}
+.wide{grid-column:1/-1}
+.wide .ph{aspect-ratio:16/8}
+.pano .ph{aspect-ratio:auto}.pano .ph img{height:auto}
+blockquote{margin:0;padding-left:16px;border-left:3px solid var(--blue);font-style:italic;color:var(--soft);font-size:16px}
+@media(max-width:760px){.shead{grid-template-columns:minmax(0,1fr)}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid,.grid.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="arbeider"><div class="wrap">
+  <h2>Arbeider</h2>
+
+  <div class="series" id="loten">
+    <div class="shead">
+      <div><h3>Serien «Løten»</h3><p class="soft">2024, pastell og akvarell, 42×59,4 cm</p></div>
+      <div>
+        <p>Okser, griser og fugler fra de nærliggende gårdene i Løten. Tegningene bringer lekenhet og naturlighet inn i utstillingen, og knytter seg til lokalsamfunnet og naturen rundt. Dyrene er kjente elementer fra bondens liv og står for en slags autentisitet og jordnærhet.</p>
+        <p>Skotske okser og svømmende griser, pyramider av sauer om sommeren etter at de er sluppet løs, traner på jordet nedenfor huset vårt, kuer i skogen, og en lang elg som krysser veien vår hele tiden.</p>
+        <p class="hand">Jeg ville tegne det jeg elsket ved å bo her i Løten.</p>
+      </div>
+    </div>
+    <div class="grid three">
+      <figure data-zoom="img/elg.jpg" data-cap="0–3 km elg, 2024, pastell og akvarell, 42×59,4 cm"><div class="ph"><img src="img/elg.jpg" alt="En stor brun elg går langs en svingete vei, med et rødt elgfareskilt" loading="lazy"></div><figcaption><i>0–3 km elg</i>, 2024</figcaption></figure>
+      <figure data-zoom="img/traner.jpg" data-cap="En romantisk morgen på Arvids åker, 2024, pastell og akvarell, 42×59,4 cm"><div class="ph"><img src="img/traner.jpg" alt="To traner danser på et brunt jorde mens en bonde kjører traktor i bakgrunnen" loading="lazy"></div><figcaption><i>En romantisk morgen på Arvids åker</i>, 2024</figcaption></figure>
+      <figure data-zoom="img/gris.jpg" data-cap="Grisespa, 2024, pastell og akvarell, 42×59,4 cm"><div class="ph"><img src="img/gris.jpg" alt="Lyse griser bader i en sølepytt mellom trær i kveldslys" loading="lazy"></div><figcaption><i>Grisespa</i>, 2024</figcaption></figure>
+      <figure data-zoom="img/svane.jpg" data-cap="Sørenga, 2024, pastell og akvarell, 42×59,4 cm"><div class="ph"><img src="img/svane.jpg" alt="En stor hvit svane på gresset ved Sørenga, badende som hopper fra et stupetårn" loading="lazy"></div><figcaption><i>Sørenga</i>, 2024</figcaption></figure>
+      <figure data-zoom="img/troll.jpg" data-cap="En helt sann historie som skjedde i Løten i fjor, 2024, pastell og akvarell, 42×59,4 cm"><div class="ph"><img src="img/troll.jpg" alt="Et grønt troll med armene fulle av steinsopp, en overrasket soppplukker med hund" loading="lazy"></div><figcaption><i>En helt sann historie som skjedde i Løten i fjor</i>, 2024</figcaption></figure>
+      <figure data-zoom="img/is.jpg" data-cap="En sommerdag på Mjøsa, 2024, pastell og akvarell, 42×59,4 cm"><div class="ph"><img src="img/is.jpg" alt="En person i stripete genser spiser is på en benk ved Mjøsa mens måker venter" loading="lazy"></div><figcaption><i>En sommerdag på Mjøsa</i>, 2024</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="park">
+    <div class="shead">
+      <div><h3>Park-serien</h3><p class="soft">2023–2024, pastell, 70×100 cm og mindre ark</p></div>
+      <div>
+        <p>En serie pastelltegninger som utforsker ulike situasjoner i parken. Ofte er det gatelysene som ikke fungerer, og skyggene forsterker mysteriet. Det er en metafor for et menneske som går i mørket og strever etter håp og lys.</p>
+        <p>Skyggene som danser rundt figurene står for de indre demonene og utfordringene vi møter, samtidig som de peker på behovet for å finne lyspunktene som kan guide oss videre. Med pastell kan jeg utforske de subtile nyansene mellom det håpefulle og det dystre, det lysende og det skyggefulle.</p>
+        <p>Til serien laget jeg også videoen <i>dalla ombre delle sera</i> om det samme blinkende lyset, med musikk skrevet spesielt for videoen av den finske komponisten, musikeren og matematikeren Jukka Lempa.</p>
+      </div>
+    </div>
+    <div class="grid">
+      <figure data-zoom="img/park.jpg" data-cap="Park, 2023, pastell, 70×100 cm"><div class="ph"><img src="img/park.jpg" alt="Kulltegning av en liten mørk skikkelse på en lys sti mellom vridde røtter og store tentakler" loading="lazy"></div><figcaption><i>Park</i>, 2023, pastell, 70×100 cm</figcaption></figure>
+      <figure data-zoom="img/mannen.jpg" data-cap="Mannen med hullet i seg, fra Park-serien, 2024, pastell og akvarell, 70×100 cm"><div class="ph"><img src="img/mannen.jpg" alt="En skikkelse går opp en bred steintrapp, skyggen bak har et hull" loading="lazy"></div><figcaption><i>Mannen med hullet i seg</i>, 2024, pastell og akvarell, 70×100 cm</figcaption></figure>
+      <figure data-zoom="img/benk.jpg" data-cap="Fra Park-serien, pastell"><div class="ph"><img src="img/benk.jpg" alt="Mørk pastelltegning av en tom parkbenk under trærne, med et gatelys som lyser i natten" loading="lazy"></div><figcaption>Fra <i>Park-serien</i>, pastell</figcaption></figure>
+      <figure data-zoom="img/hamar2.jpg" data-cap="Park-serien, separatutstilling på Kunstfestivalen, Hamar 2024"><div class="ph"><img src="img/hamar2.jpg" alt="Femten mørke pastelltegninger av parker om natten hengt i et rutenett på en hvit vegg" loading="lazy"></div><figcaption>Park-serien, separatutstilling på Kunstfestivalen, Hamar 2024</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="pyroclastic">
+    <div class="shead">
+      <div><h3>Pyroclastic cloud (The past becomes the present)</h3><p class="soft">2022, blekk på papir, A3</p></div>
+      <div>
+        <p>Jeg begynte på serien under et kunstneropphold i Roma i februar 2022. Den 8. februar besøkte jeg Pompeii for første gang, en by forseglet i aske. I utstillingsvinduer lå gipsavstøpninger av mennesker som døde i år 79, med poseringene og følelsene gjengitt i detalj. Jeg kunne ikke stoppe, og begynte å tegne dem med blekk, først etter hukommelsen og så etter arkivfotografier fra utgravningene.</p>
+        <p>For meg er figurene forbundet med vår egen tid: mennesker som fryser fast i et hav av informasjon, og flyktninger som drives bort av trusler skapt av natur og mennesker. Jeg var i Roma da krigen i Ukraina brøt ut 24. februar, og tegningene fikk en ny betydning. Det var min måte å innse det forferdelige i det som skjedde, og som ennå ikke har tatt slutt.</p>
+        <blockquote>«They are not statues, but corpses, moulded by Vesuvius; the skeletons are still there, in those casings of plaster which reproduce what time would have destroyed.» Marc Monnier</blockquote>
+      </div>
+    </div>
+    <div class="grid three">
+      <figure data-zoom="img/pyro4.jpg" data-cap="Pyroclastic cloud, 2022, blekk på papir"><div class="ph"><img src="img/pyro4.jpg" alt="Blekktegning av en liggende skikkelse foran Vesuv" loading="lazy"></div><figcaption><i>Pyroclastic cloud</i>, 2022</figcaption></figure>
+      <figure data-zoom="img/pyro2.jpg" data-cap="Pyroclastic cloud, 2022, blekk på papir"><div class="ph"><img src="img/pyro2.jpg" alt="Blekktegning av en sammenkrøpet skikkelse ved amforaer" loading="lazy"></div><figcaption><i>Pyroclastic cloud</i>, 2022</figcaption></figure>
+      <figure data-zoom="img/pyro7.jpg" data-cap="Pyroclastic cloud, 2022, blekk på papir"><div class="ph"><img src="img/pyro7.jpg" alt="Blekktegning av to liggende skikkelser i en utgravning med Vesuv i bakgrunnen" loading="lazy"></div><figcaption><i>Pyroclastic cloud</i>, 2022</figcaption></figure>
+      <figure class="wide" data-zoom="img/pyro_inst.jpg" data-cap="Pyroclastic cloud, 18 blekktegninger, Klevfos 2024"><div class="ph"><img src="img/pyro_inst.jpg" alt="Atten gråtonede blekktegninger av liggende skikkelser lagt ut på gulvet i en gammel fabrikk" loading="lazy"></div><figcaption>Hele serien, Klevfos 2024</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="alexander">
+    <div class="shead">
+      <div><h3>Alexander den store</h3><p class="soft">2023, pastell og akvarell på papir. Triptyk, 105×280 cm, og en rund tegning (nr. 4)</p></div>
+      <div>
+        <p>En serie store tegninger om den makedonske kongen som ble en legende allerede mens han levde. Utgangspunktet var et marmorrelieff fra kirkefasader som viser Alexander som stiger til himmels, løftet av griffer, for å skue verden ovenfra. Deretter følger hans nedstigning i havets dyp i en slags dykkerklokke, og til slutt Dantes helvete, der Alexander er plassert i den syvende sirkel blant tyranner og røvere.</p>
+        <p>Det fjerde bildet viser det Alexander så fra himmelen: jorden som en sirkel, omringet av havet som en enorm slange. Jeg er fascinert av hvordan en ekte historisk person ble forvandlet til eventyr og myte, og ser en parallell til vår egen tid, der mange politikere også omgis av legender.</p>
+      </div>
+    </div>
+    <div class="grid">
+      <figure class="wide" data-zoom="img/alex_triptyk.jpg" data-cap="Alexander den store, 2023, pastell og akvarell, triptyk"><div class="ph"><img src="img/alex_triptyk.jpg" alt="Tre høye tegninger: en mann løftet av griffer, en mann med fisk i havdypet, og en mann omviklet av en slange over et rødt hode" loading="lazy"></div><figcaption><i>Alexander den store</i>, 2023, triptyk: til himmels, i havets dyp og i helvete</figcaption></figure>
+      <figure data-zoom="img/alex_verden.jpg" data-cap="Alexander den store, nr. 4: jorden omringet av havet som en slange"><div class="ph"><img src="img/alex_verden.jpg" alt="Rund blå tegning av en slange som ringer inn en verden med pyramider, fjell, et tre og dyr" loading="lazy"></div><figcaption>Nr. 4: det Alexander så fra himmelen</figcaption></figure>
+      <figure data-zoom="img/alex_detalj.jpg" data-cap="Alexander den store, detalj"><div class="ph"><img src="img/alex_detalj.jpg" alt="Nærbilde av en mann med blinde øyne og en brun slange viklet rundt kroppen" loading="lazy"></div><figcaption>Detalj fra det tredje bildet</figcaption></figure>
+      <figure data-zoom="img/alex_rena.jpg" data-cap="Alexander den store, KunstaRena-festivalen, Rena 2023"><div class="ph"><img src="img/alex_rena.jpg" alt="Triptyken hengt på veggen av en treboks i skogen" loading="lazy"></div><figcaption>KunstaRena-festivalen, Rena 2023</figcaption></figure>
+      <figure data-zoom="img/klevfos.jpg" data-cap="Alexander den store, hæærn fløtte, Klevfos 2024"><div class="ph"><img src="img/klevfos.jpg" alt="To av tegningene hengt i et gammelt fabrikkrom, med den runde tegningen på gulvet" loading="lazy"></div><figcaption><i>hæærn fløtte</i>, Klevfos 2024</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="berlevag">
+    <div class="shead">
+      <div><h3>Tetrapodene i Berlevåg</h3><p class="soft">2015, maling på betong, moloen i Berlevåg, Finnmark. Sammen med Dmitrii Novitskii</p></div>
+      <div><p>Ansikter malt på de enorme betongtetrapodene i moloen i Berlevåg, de samme blokkene som beskytter havnen mot Barentshavet. Hvite og svarte masker med enkle linjer ser ut over havet, mot fiskebåtene og Hurtigruten, som en stille forsamling av voktere.</p><p>Verket er ett av flere store arbeider jeg har laget for offentlige rom i Nord-Norge, sammen med prosjekter i Kjøllefjord, Kirkenes og Sandnessjøen.</p></div>
+    </div>
+    <div class="grid">
+      <figure class="wide" data-zoom="img/berl_regnbue.jpg" data-cap="Tetrapodene i Berlevåg, 2015"><div class="ph"><img src="img/berl_regnbue.jpg" alt="Malte ansikter på betongtetrapoder ved havet under en regnbue" loading="lazy"></div><figcaption>Tetrapodene i Berlevåg, 2015</figcaption></figure>
+      <figure data-zoom="img/berl1.jpg" data-cap="Tetrapodene i Berlevåg, 2015"><div class="ph"><img src="img/berl1.jpg" alt="Tre tetrapoder med svarte og hvite malte ansikter foran havet" loading="lazy"></div><figcaption>Ved moloen</figcaption></figure>
+      <figure data-zoom="img/berl_bla.jpg" data-cap="Tetrapodene i Berlevåg, 2015"><div class="ph"><img src="img/berl_bla.jpg" alt="Flere tetrapoder med malte ansikter under blå himmel" loading="lazy"></div><figcaption>I sola</figcaption></figure>
+      <figure data-zoom="img/berl_kveld.jpg" data-cap="Tetrapodene i Berlevåg, 2015"><div class="ph"><img src="img/berl_kveld.jpg" alt="Malte ansikter på tetrapoder i rosa kveldslys" loading="lazy"></div><figcaption>I kveldslyset</figcaption></figure>
+      <figure data-zoom="img/berl_hurtigruten.jpg" data-cap="Tetrapodene i Berlevåg, 2015"><div class="ph"><img src="img/berl_hurtigruten.jpg" alt="Malte tetrapoder i skumringen med Hurtigruten i bakgrunnen" loading="lazy"></div><figcaption>Med Hurtigruten ved kai</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="sandnessjoen">
+    <div class="shead">
+      <div><h3>Veggmaleri i Sandnessjøen</h3><p class="soft">Sommeren 2015, maling på fasade, Sandnessjøen sentrum. Sammen med Aleksandr Menukhov</p></div>
+      <div><p>Badende i fargerike badedrakter stuper ned over en lilla fasade og forsvinner i svarte hull, mens fargesprut står opp rundt dem. Verket handler om pionerene, de som ikke er redde for å kaste seg ut i det mørke og ukjente.</p><p>Maleriet er ett av to store gatekunstverk som Aleksandr Menukhov og jeg laget i Sandnessjøen sentrum sommeren 2015, i prosjektet <i>Velkommen hjem</i>. Verkene var en gave til åpningen av Kulturbadet. Det andre verket viser en løpende hare, et bilde på frihet, men også på hast og frykt. Prosjektet var et barentssamarbeid mellom ArtBase Helgeland 66°N og Arkhangelsk International Cultural Center, kuratert av Ina Otzko og Cornelius Stiefenhofer og støttet av Barentssekretariatet.</p><p><a href="https://www.alstahaug.kommune.no/artikler/2015/q2/2015-06-30-tusen-takk-for-kunsten" target="_blank" rel="noopener">«Tusen takk for kunsten!», Alstahaug kommune, 2015</a></p></div>
+    </div>
+    <div class="grid">
+      <figure class="wide" data-zoom="img/sand_pano.jpg" data-cap="Veggmaleri i Sandnessjøen, 2015"><div class="ph"><img src="img/sand_pano.jpg" alt="Lilla fasade med malte badende som stuper ned i svarte hull, i solnedgang ved havet" loading="lazy"></div><figcaption>Veggmaleri i Sandnessjøen, 2015</figcaption></figure>
+      <figure class="wide" data-zoom="img/sand_hare.jpg" data-cap="Haren, Velkommen hjem, Sandnessjøen 2015"><div class="ph"><img src="img/sand_hare.jpg" alt="Stor hvit løpende hare malt på en fargerik fasade med geometriske mønstre, med folk som ser på" loading="lazy"></div><figcaption>Haren, det andre verket i <i>Velkommen hjem</i></figcaption></figure>
+      <figure data-zoom="img/sand_publikum.jpg" data-cap="Veggmaleri i Sandnessjøen, 2015, detalj"><div class="ph"><img src="img/sand_publikum.jpg" alt="To personer står og ser på de stupende figurene på veggen" loading="lazy"></div><figcaption>Detalj med publikum</figcaption></figure>
+      <figure data-zoom="img/sand_hare_detalj.jpg" data-cap="Haren, detalj, Sandnessjøen 2015"><div class="ph"><img src="img/sand_hare_detalj.jpg" alt="Nærbilde av den hvite haren i sprang" loading="lazy"></div><figcaption>Haren, detalj</figcaption></figure>
+      <figure data-zoom="img/sand_stillas.jpg" data-cap="Veggmaleri i Sandnessjøen, 2015, under arbeid"><div class="ph"><img src="img/sand_stillas.jpg" alt="Veggmaleriet med stillas foran fasaden" loading="lazy"></div><figcaption>Stillaset står fortsatt</figcaption></figure>
+      <figure data-zoom="img/sand_arbeid.jpg" data-cap="Under arbeidet med veggmaleriet i Sandnessjøen, 2015"><div class="ph"><img src="img/sand_arbeid.jpg" alt="To malere i oransje kjeledresser foran veggmaleriet" loading="lazy"></div><figcaption>Under arbeidet</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="kjollefjord">
+    <div class="shead">
+      <div><h3>Veggmaleri i Kjøllefjord</h3><p class="soft">2015, maling og fiskebøyer på fasade. Sammen med Dmitrii Novitskii</p></div>
+      <div><p>En lang fasade ved fjorden er blitt en skog av hvite trær med svarte konturer og striper i oransje, gult og blått. En dykker i gammeldags dykkerdrakt maler trærne med lang pensel, og ekte oransje fiskebøyer henger som frukt i greinene.</p><p>Bøyene ble hengt opp sammen med folk fra bygda, og flere av dem bærer navn. På én står navnene våre og datoen 1. august 2015.</p></div>
+    </div>
+    <div class="grid">
+      <figure class="wide pano" data-zoom="img/kjol_pano.jpg" data-cap="Veggmaleri i Kjøllefjord, 2015, åpning"><div class="ph"><img src="img/kjol_pano.jpg" alt="Panorama av fasaden med malte trær og bøyer ved fjorden, med folk som ser på" loading="lazy"></div><figcaption>Åpningen, med fjorden i bakgrunnen</figcaption></figure>
+      <figure data-zoom="img/kjol_dykker.jpg" data-cap="Veggmaleri i Kjøllefjord, 2015, detalj"><div class="ph"><img src="img/kjol_dykker.jpg" alt="En malt dykker med lang pensel ved siden av malingsspann og et hvitt tre med oransje bøyer" loading="lazy"></div><figcaption>Dykkeren som maler skogen</figcaption></figure>
+      <figure data-zoom="img/kjol_boyer.jpg" data-cap="Veggmaleri i Kjøllefjord, 2015, detalj"><div class="ph"><img src="img/kjol_boyer.jpg" alt="Malte trær i hvitt, blått og oransje med ekte fiskebøyer festet til veggen" loading="lazy"></div><figcaption>Fiskebøyer som frukt</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="series" id="utstillinger">
+    <div class="shead">
+      <div><h3>hæærn fløtte</h3><p class="soft">Separatutstilling, Klevfos Industrimuseum, Løten, 30. juni–31. juli 2024</p></div>
+      <div><p>Etter et års residensopphold på Klevfos viste jeg Park-serien, serien «Løten», <i>Alexander den store</i> og <i>Pyroclastic cloud</i> mellom papirmaskinene, valsene og murveggene i den gamle tremassefabrikken. Til utstillingen holdt jeg et tegneverksted der hver deltaker tegnet sitt eget dyr til et felles stort dyreverk i middelalderstil.</p><p>Samme år hadde jeg også en separatutstilling med Park-serien på Kunstfestivalen i Hamar.</p></div>
+    </div>
+    <div class="grid three">
+      <figure data-zoom="img/klev_hall.jpg" data-cap="hæærn fløtte, Klevfos Industrimuseum, 2024"><div class="ph"><img src="img/klev_hall.jpg" alt="Fabrikkhall med gamle papirmaskiner og pasteller hengt på maskinene og et trestativ" loading="lazy"></div><figcaption>Fabrikkhallen</figcaption></figure>
+      <figure data-zoom="img/klev_loten.jpg" data-cap="Serien «Løten» på Klevfos, 2024"><div class="ph"><img src="img/klev_loten.jpg" alt="Fire fargerike dyretegninger på en avskallet vegg" loading="lazy"></div><figcaption>Serien «Løten»</figcaption></figure>
+      <figure data-zoom="img/klev_staffeli.jpg" data-cap="Park-serien på et gammelt trestativ, Klevfos 2024"><div class="ph"><img src="img/klev_staffeli.jpg" alt="Seks mørke parktegninger på et slitt trestativ" loading="lazy"></div><figcaption>Park-serien på trestativ</figcaption></figure>
+      <figure data-zoom="img/klev_park2.jpg" data-cap="Park-serien på papirmaskinen, Klevfos 2024"><div class="ph"><img src="img/klev_park2.jpg" alt="To tegninger hengt på en papirmaskin, en trapp og en mørk park" loading="lazy"></div><figcaption>Park-serien på papirmaskinen</figcaption></figure>
+      <figure data-zoom="img/klev_par.jpg" data-cap="Pastelltegning i den gamle heisen, Klevfos 2024"><div class="ph"><img src="img/klev_par.jpg" alt="En fargerik tegning av to omfavnende skikkelser hengt i en gammel vareheis med papirruller" loading="lazy"></div><figcaption>I den gamle vareheisen</figcaption></figure>
+      <figure data-zoom="img/klev_fabrikk.jpg" data-cap="Klevfos industrimuseum, 2024, pastell, 42×59,4 cm"><div class="ph"><img src="img/klev_fabrikk.jpg" alt="Pastell av de røde teglbygningene på Klevfos foran en gammel presse" loading="lazy"></div><figcaption><i>Klevfos industrimuseum</i>, 2024</figcaption></figure>
+      <figure data-zoom="img/klev_mur.jpg" data-cap="Park-serien på murveggen, Klevfos 2024"><div class="ph"><img src="img/klev_mur.jpg" alt="Tre parktegninger hengt på et rør langs en rå murvegg" loading="lazy"></div><figcaption>Park-serien på murveggen</figcaption></figure>
+      <figure data-zoom="img/klev_park1.jpg" data-cap="Park-serien mellom valsene, Klevfos 2024"><div class="ph"><img src="img/klev_park1.jpg" alt="En parktegning festet til en rusten papirmaskin" loading="lazy"></div><figcaption>Mellom valsene</figcaption></figure>
+      <figure data-zoom="img/hamar1.jpg" data-cap="Park-serien, Kunstfestivalen, Hamar 2024"><div class="ph"><img src="img/hamar1.jpg" alt="Gallerirom med Park-serien på to vegger" loading="lazy"></div><figcaption>Kunstfestivalen, Hamar 2024</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.vid{background:var(--blue);color:#fff}
+.vid h2{color:#fff}
+.vid .lead{margin:0 0 24px;max-width:62ch;color:#e3e7ff}
+.vlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;border-top:1px solid rgba(255,255,255,.5)}
+.vlist li{border-bottom:1px solid rgba(255,255,255,.35)}
+.vlist a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:14px 0;text-decoration:none;min-height:44px}
+.vlist a:hover .t{text-decoration:underline}
+.vlist .t{font-weight:600;font-size:19px}
+.vlist .d{color:#cdd5ff;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.vlist .play{display:inline-block;width:0;height:0;border-left:10px solid var(--red);border-top:6px solid transparent;border-bottom:6px solid transparent;margin-right:10px}
+.aq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px 48px}
+@media(max-width:700px){.vlist,.aq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band vid" id="video"><div class="wrap">
+  <h2>Video</h2>
+  <p class="lead">Videoarbeider fra 2017 til 2023. Videoene ligger på Vimeo og er passordbeskyttet. Ta kontakt for passord.</p>
+  <div class="aq" style="margin-bottom:32px;padding:24px 0;border-top:1px solid rgba(255,255,255,.5)">
+    <div><h3 style="color:#fff;font-size:30px"><i>aqua vitae</i></h3><p style="margin:6px 0 0;color:#cdd5ff;font-size:15px">2022, digital video, farge, stereo, 2:30 min, engelske undertekster. Laget i Roma, Circolo Scandinavo</p></div>
+    <div><p style="margin:0 0 12px">«Livets vann». Videoen utforsker vannets betydning med humor, gjennom et personlig og historisk blikk: storslåtte romerske akvedukter og fontener stilles opp mot at min bestemors hus først fikk innlagt vann på 1950-tallet.</p><p style="margin:0">Med lekne undertekster minner filmen om at romerne brukte opptil 1000 liter vann per person om dagen, mens mange samfunn i dag fortsatt mangler vann. Vann er både luksus og nødvendighet.</p></div>
+  </div>
+  <ul class="vlist" id="vlist"></ul>
+</div></section>
+
+<style>
+.up{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.up div{border-top:3px solid var(--red);padding-top:12px}
+.up b{display:block;font-size:28px;font-weight:800;font-variant-numeric:tabular-nums}
+.up span{display:block;font-size:15px;line-height:1.45}
+@media(max-width:900px){.up{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="kommende" style="background:var(--paper)"><div class="wrap">
+  <h2>Kommende</h2>
+  <div class="up">
+    <div><b>2026</b><span>Gruppeutstilling, Tegnerforbundet</span></div>
+    <div><b>2027</b><span>Separatutstilling, Løten</span></div>
+    <div><b>2027</b><span>Kjerringøy Land Art Biennale</span></div>
+    <div><b>2027</b><span>KunstaRena-festivalen, Rena</span></div>
+  </div>
+</div></section>
+
+<style>
+.om{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.4fr);gap:24px 56px;align-items:start}
+.om figure{margin:0;cursor:zoom-in}.om figure img{width:100%;height:auto;border-radius:3px}.om figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.om .facts{margin-top:24px}
+.om p{margin:0 0 16px;max-width:66ch}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+.facts b{font-weight:600}
+@media(max-width:760px){.om{grid-template-columns:minmax(0,1fr)}.om figure{max-width:420px}}
+@media(max-width:420px){.facts li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="band" id="om"><div class="wrap">
+  <h2>Om Glafira</h2>
+  <div class="om">
+    <figure data-zoom="img/selvportrett.jpg" data-cap="Selvportrett, 2024, pastell"><img src="img/selvportrett.jpg" alt="Pastell-selvportrett av en kvinne med lyst hår, ansiktet delt i varme og kalde felt, med et mørkt hull i halsen" loading="lazy"><figcaption><i>Selvportrett</i>, 2024, pastell</figcaption></figure>
+    <div>
+      <p>Glafira Galuzina (f. 1980 i Murmansk) er billedkunstner, kurator, kunsthistoriker og produsent, og bor og arbeider i Løten. Hun arbeider mest med tegning og videokunst. Verkene er konseptuelle og intuitive, ofte humoristiske, og kretser rundt relasjoner mellom mennesker, kollektive atferdsmønstre og sosial dynamikk.</p>
+      <p>Hun har stilt ut i Norge, England, Hellas, Tyskland og Russland, blant annet på Nasjonalmuseet, FORMAT i Derby, Barents Spektakel og Hamar Kunstfestival. Hun har laget store offentlige verk i Kjøllefjord, Berlevåg, Kirkenes og Sandnessjøen, og har hatt residensopphold i Roma, Berlin, Vadsø og på Klevfos.</p>
+      <p>Siden 2015 har hun kuratert og produsert over 15 utstillinger i Norge og Russland. Hun har drevet galleriet CH9 og jobbet som lærer og assisterende direktør ved en kunstskole, og hun har siden 2018 vært koordinator og jurymedlem for Kjerringøy Land Art Biennale.</p>
+      <ul class="facts">
+      <li><b>Bor</b><span>Løten, Innlandet</span></li>
+      <li><b>Utdanning</b><span>Kunsthistoriker og kunsthistorielærer, Murmansk statlige pedagogiske universitet (1999–2004). NOKUT-godkjent som bachelor- og mastergrad</span></li>
+      <li><b>Medlem</b><span>Tegnerforbundet, BKI og NBK</span></li>
+    </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px}
+.cvg h3{font-size:20px;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.cvl{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.45}
+.cvl li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.cvl .y{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.span2{grid-column:span 2}
+details{margin-top:32px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+@media(max-width:900px){.cvg{grid-template-columns:repeat(2,minmax(0,1fr))}.span2{grid-column:auto}}
+@media(max-width:600px){.cvg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="cv" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>CV i utvalg</h2>
+  <div class="cvg" id="cvg"></div>
+  <details><summary>Presse og publikasjoner</summary><ul class="cvl" id="press" style="margin-top:8px"></ul></details>
+</div></section>
+
+<style>
+.kontakt{background:var(--blue);color:#fff}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.kgrid h2{color:#fff;font-size:clamp(32px,5vw,58px);margin:0}
+.kbox{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.kbox a{font-size:21px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--red);overflow-wrap:anywhere}
+.kbox button{font:600 16px Archivo,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.kbox button:hover{background:#fff;color:var(--blue)}
+.kbox .msg{font-size:14px;color:#d6dcff;min-height:1.4em}
+@media(max-width:700px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section class="band kontakt" id="kontakt"><div class="wrap kgrid">
+  <h2>Ta kontakt for utstillinger, oppdrag, verksteder og samarbeid.</h2>
+  <div class="kbox">
+    <a href="mailto:glafira.kunst@gmail.com">glafira.kunst@gmail.com</a>
+    <button type="button" id="copy">Kopier e-postadressen</button>
+    <span class="msg" id="msg" aria-live="polite"></span>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Glafira Galuzina · Løten</span><span>Org.nr. 920 612 164</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;color:#fff}
+dialog::backdrop{background:rgba(8,10,20,.9)}
+dialog img{max-width:96vw;max-height:84vh;width:auto;height:auto;margin:0 auto}
+dialog p{text-align:center;margin:10px 0 0;font-size:15px}
+dialog button{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1.5px solid #fff;background:transparent;color:#fff;font-size:24px;cursor:pointer}
+</style>
+<dialog id="lb" aria-label="Forstørret bilde"><button type="button" id="lbx" aria-label="Lukk">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const videos=[
+    ["dalla ombre delle sera","2023 · 3:17","795933160"],
+    ["Suoni di Mostre","2023 · 2:42","795932355"],
+    ["aqua vitae","2022 · 2:30","678698872"],
+    ["want most","2021 · 1:52","638437131"],
+    ["(rumbling, whooshing, howling, creaking)","2020 · 2:39","460960353"],
+    ["singing moon","","459954876"],
+    ["Splitting Polaris","","385476913"],
+    ["23 desember","","384367732"],
+    ["1991","","352012869"],
+    ["neste til høyre","2018","294047323"],
+    ["MHOC","","239033214"]
+  ];
+  document.getElementById("vlist").innerHTML=videos.map(([t,d,id])=>`<li><a href="https://vimeo.com/${esc(id)}" target="_blank" rel="noopener"><span class="t"><span class="play" aria-hidden="true"></span>${esc(t)}</span><span class="d">${esc(d)}</span></a></li>`).join("");
+
+  const cv=[
+    ["Separatutstillinger",[["2024","hæærn fløtte, Klevfos Industrimuseum, Løten"],["2024","Soloshow, Hamar Kunstfestival"],["2020","1991, NoPlace Gallery, Oslo"],["2015","Survival Instructions, Barents Spektakel, Kirkenes"],["2013","Obe dve, Murmansk Regional Art Museum"]]],
+    ["Stipender og priser",[["2024","Næringsstøtte, Løten kommune"],["2023","Hallvard Trættebergs stipend"],["2023","Næringsstøtte, Løten kommune"],["2022","BKH, gjesteateliertilskudd"],["2020","Oslo kommunes krisestipend"],["2019","Reisestipend, Barentssekretariatet"],["2018","Reisestipend, OCA"]]],
+    ["Residensopphold",[["2023–24","Klevfos Industrimuseum, Løten"],["2022–23","Circolo Scandinavo, Roma"],["2019","Gjesteatelieret i Vadsø"],["2019","Studio 11, Skulpturenzentrum, Berlin"],["2018","Casa Randi, Tenerife"],["2015","High North AiR Network, Lofoten og Finnmark"],["2015","ArtBase Helgeland 66°N, Sandnessjøen"],["2013","BAR International, Kirkenes"]]],
+    ["Utvalgte gruppeutstillinger",[["2026","For History, Change Position, Tromsø Kunstforening"],["2025","The OPEN NIGHTS Festival, Hellas"],["2023","Innlandsutstillingen, Hamar"],["2023","KunstaRena-festivalen, Rena"],["2023","Film 2023, LCB Depot, Leicester"],["2023","FORMAT International Photography Festival, Derby"],["2022","Fresh legs, Inselgalerie, Berlin"],["2022","Jeg kaller det kunst, Nasjonalmuseet, Oslo"],["2020","Sammen, Gjesteatelieret i Vadsø"],["2019","Lit Naits (Oh, Brother), QB Gallery, Oslo"],["2018","Gamma festival, St. Petersburg"],["2017","Letters to the Future, DK Roza, St. Petersburg"],["2016","Trusselbildet, Norsk Luftfartsmuseum, Bodø"],["2016","Berlin: Making of, ZUKUNFT am Ostkreuz, Berlin"],["2015","Design a Pattern for Russian Market Tents, Kirkenes"]],"span2"],
+    ["Prosjekter, kuratering og formidling",[["2018–26","Kjerringøy Land Art Biennale, koordinator og jurymedlem"],["2024","Tegneverksted for barn og voksne, Klevfos"],["2019","BOA in Public Space Program, Oslo (kurator)"],["2019","«Fra ikon til bulldoser», foredrag, Blaker"],["2018","Dark Ecology, Sonic Acts, site manager"],["2018","Nemoskva, NCCA, vandreutstilling i 12 byer"],["2017","Open Systems, Garage Museum of Contemporary Art"],["2015–16","«Den røde armés tilbaketrekning», Nordnorsk Kunstmuseum m.fl. (kurator)"]]]
+  ];
+  const row=([y,t])=>`<li><span class="y">${esc(y)}</span><span>${esc(t)}</span></li>`;
+  document.getElementById("cvg").innerHTML=cv.map(([h,items,cls])=>`<div class="${cls||""}"><h3>${esc(h)}</h3><ul class="cvl">${items.map(row).join("")}</ul></div>`).join("");
+
+  const press=[["2024","«Drømmen om skogen», Løten kommune"],["2023","«Stipend-vinner Glafira utfolder seg på Klevfos», Løten kommune"],["2023","«Glafira fikk Trætteberg-stipendet 2023», Løten kommune"],["2022","Jeg kaller det kunst, utstillingskatalog, Nasjonalmuseet"],["2020","«Utenomjordiske bortføringer på Kontraskjæret i Oslo», Journalen"],["2020","«Videokunst under trekronene», OFKS blogg"],["2019","«Bildene ble tatt i iskaldt vann», Romerikes Blad"],["2019","Perspektiv, Klassekampen"],["2018","Den røde armés tilbaketrekning, red. med Ivan Galuzin, Orkana Forlag"],["2017","«The huddled audience», tekst av Stian Gabrielsen"],["2015","«Iskald krim», Morgenbladet"],["2015","«Fem dager Barents Spektakel», Kunstforum"]];
+  document.getElementById("press").innerHTML=press.map(row).join("");
+
+  document.getElementById("yr").textContent=new Date().getFullYear();
+
+  const lb=document.getElementById("lb"),lbi=document.getElementById("lbi"),lbc=document.getElementById("lbc");
+  document.querySelectorAll("[data-zoom]").forEach(f=>{
+    f.tabIndex=0;f.setAttribute("role","button");
+    const open=()=>{lbi.src=f.dataset.zoom;lbi.alt=f.querySelector("img").alt;lbc.textContent=f.dataset.cap||"";try{lb.showModal()}catch(e){lb.setAttribute("open","")}};
+    f.addEventListener("click",open);
+    f.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+  });
+  document.getElementById("lbx").addEventListener("click",()=>lb.close());
+  lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+
+  const msg=document.getElementById("msg");
+  document.getElementById("copy").addEventListener("click",async()=>{
+    try{await navigator.clipboard.writeText("glafira.kunst@gmail.com");msg.textContent="Kopiert."}
+    catch(e){msg.textContent="Kunne ikke kopiere. Adressen er glafira.kunst@gmail.com"}
+  });
+}
+</script>
+</body>
+</html>
